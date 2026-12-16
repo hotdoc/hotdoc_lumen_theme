@@ -1,8 +1,8 @@
 project('hotdoc_lumen_theme', 'c', version: '0.16')
 
 theme = subproject('hotdoc_bootstrap_theme',
-  default_options: ['less_include_path=' +
-  join_paths(meson.current_source_dir(), 'less')]
+  default_options: ['sass_include_path=' +
+  join_paths(meson.current_source_dir(), 'scss')]
 )
 
 dist = find_program('dist.py')

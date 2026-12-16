@@ -1,0 +1,26 @@
+// Bootswatch Slate with hotdoc tweaks.
+//
+// The vendored bootswatch variables (_bootswatch-slate.scss) use !default, so
+// the overrides below must be set before importing it.
+
+// Palette needed by the overrides, same as in bootswatch
+$gray-dark:              #3A3F44 !default;
+$brand-success:          #62c462 !default;
+
+$icon-font-path:         "../fonts/";
+
+$link-color:             #87CEFA;
+$link-hover-color:       darken($link-color, 10%);
+
+$input-group-addon-bg:   $gray-dark;
+$code-color:             $brand-success;
+$code-bg:                #272822;
+
+// Harmonize with our prism theme
+$pre-bg:                 #2d2d2d;
+$pre-color:              #ccc;
+
+// bootswatch's Less-style fadein() is not a Sass function
+$popover-arrow-outer-color: fade-in(rgba(0,0,0,.2), 0.05);
+
+@import "bootswatch-slate";
